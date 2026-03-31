@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Spam Classifier</title>
+</head>
+<body>
+    <h2>Spam Message Detector</h2>
+
+    <form action="/predict" method="post">
+        <input type="text" name="message" placeholder="Enter message" required>
+        <button type="submit">Check</button>
+    </form>
+
+    {% if prediction %}
+        <h3>Result: {{ prediction }}</h3>
+        <p>Message: {{ message }}</p>
+    {% endif %}
+</body>
+</html>
